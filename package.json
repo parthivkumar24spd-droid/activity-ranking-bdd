@@ -1,0 +1,19 @@
+{
+  "name": "activity-ranking-api-bdd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Spec-first BDD suite (Cucumber + TypeScript) for the Activity Ranking API",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:fast": "cucumber-js --tags \"not @slow\"",
+    "test:dry": "cucumber-js --dry-run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.0",
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  },
+  "engines": { "node": ">=18.17" }
+}
